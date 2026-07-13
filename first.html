@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background-color: antiquewhite;
+        }
+
+        .profile-card{
+            width: 420px;
+            border-radius: 20px;
+        }
+
+        #output{
+            font-size:18px;
+            line-height:35px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+
+    <div class="card shadow p-4 profile-card">
+
+        <h2 class="text-center mb-4">
+            Student Profile
+        </h2>
+
+        <button class="btn btn-primary w-100 mb-3" onclick="showProfile()">
+            Show Details
+        </button>
+
+        <div id="output"></div>
+
+    </div>
+
+</div>
+
+<script>
+
+    // String
+    var name = "Varun Ballolli";
+
+    // String
+    var email = "vishwnathbalolli120@gmail.com";
+
+    // Number
+    let age = 20;
+
+    // Number
+    let phone = 1234567890;
+
+    // String
+    const city = "Athani";
+
+    // String
+    var state = "Karnataka";
+
+    // Number
+    let cgpa = 8.7;
+
+    // Boolean
+    const placementReady = true;
+
+    // String
+    const internship = "Software Internship";
+
+    function showProfile(){
+
+        document.getElementById("output").innerHTML = `
+            <b>Name :</b> ${name}<br>
+
+            <b>Email :</b> ${email}<br>
+
+            <b>Age :</b> ${age}<br>
+
+            <b>Phone :</b> ${phone}<br>
+
+            <b>City :</b> ${city}<br>
+
+            <b>State :</b> ${state}<br>
+
+            <b>CGPA :</b> ${cgpa}<br>
+
+            <b>Placement Ready :</b> ${placementReady}<br>
+
+            <b>Internship :</b> ${internship}
+        `;
+
+    }
+
+</script>
+
+</body>
+</html>
